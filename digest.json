@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-02",
   "meta": {
     "feed": "aiweb",
     "title": "AI Web Digest",
@@ -21,6 +21,528 @@
     "source_note": "from AI lab announcements, expert curators, Hacker News and the tech press"
   },
   "digests": [
+    {
+      "date": "2026-12-02",
+      "title": "AI web digest",
+      "intro_html": "<p>AWS re:Invent dominated the window. Amazon released its first open-weight model, and AWS announced on-premises deployments of both Claude and OpenAI models. Anthropic published AI-discovered, Lean-checked results on lattice cryptography that experts say are asymptotic and do not threaten deployed encryption. Several scheduled changes took effect on 30 November and 1 December: Claude Sonnet 4.5 retired, Gemini 2.5 Pro and Flash now reroute, and Gemini 4's introductory pricing ended.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Amazon released Ergo, a 1.1-trillion-parameter open-weight model, priced at $1 and $3 per million tokens on Bedrock.</strong>",
+              "html": "<p><strong>Amazon released Ergo, a 1.1-trillion-parameter open-weight model, priced at $1 and $3 per million tokens on Bedrock.</strong> It is a mixture-of-experts model with 55 billion parameters active per token and a 1-million-token context window, and its weights can be downloaded from Hugging Face.</p>\n<ul>\n<li><strong>Why it matters:</strong> It is the first open-weight model from a US hyperscaler at this scale. Amazon positions it against Chinese open models, and it already runs in Claude Code, Codex, OpenCode and Kiro, per The Decoder. Its launch drew 1,660 points on Hacker News, and AINews, The Decoder and TechCrunch all covered it.</li>\n<li><strong>What you could use it for:</strong> As a cheap backend for long agent runs in Claude Code or OpenCode through Bedrock; for long-document work that needs the 1M context; for self-hosting where data must stay in-house, if you have the hardware (the BF16 weights are 2.22 TB, and MXFP4 is 626 GB); and as a baseline to compare against Kimi K3.1 Pro on your own tasks.</li>\n<li><strong>Cost and speed:</strong> Bedrock charges $1 per million input tokens, $3 per million output tokens and $0.03 per million cached input tokens, with zero data retention, according to the model card. Amazon claims over 400 output tokens per second on Bedrock. A Turbo mode on its new Trainium3SR system claims 2,200 tokens per second, but it is in limited preview with pricing to be announced. On Amazon's internal software-engineering benchmark, Amazon reports an average of 14.3 minutes and $1.41 per task, against 21.7 minutes and $1.58 for Kimi K3.1 Pro. Artificial Analysis, as relayed by AINews, scored it 38 on its Intelligence Index, just behind Kimi K3.1 Pro, but found it used about 139,000 output tokens per task against about 11,000 for GPT-6.1 Terra.</li>\n<li><strong>Caveats:</strong> Amazon's own model card bolds Kimi K3.1 Pro as the best open-weight model on most benchmarks, including DeepSWE (77.9 against 74.2) and Terminal-Bench 4.0 (63.3 against 46.2). &quot;First&quot; is qualified as &quot;first among U.S. open-weights models.&quot; The Decoder reports that the licence requires a separate agreement with Amazon for model-as-a-service operators with more than $20 million in revenue; the licence text itself was not read. The model is text-only and always reasons at a fixed effort. TechCrunch notes that self-hosting is optimised for Amazon's Trainium3 chips.</li>\n<li><strong>Read next:</strong> <a href=\"https://huggingface.co/Amazon-FMR/Ergo\" target=\"_blank\" rel=\"noopener noreferrer\">Ergo model card on Hugging Face</a></li>\n</ul>",
+              "text": "Amazon released Ergo, a 1.1-trillion-parameter open-weight model, priced at $1 and $3 per million tokens on Bedrock. It is a mixture-of-experts model with 55 billion parameters active per token and a 1-million-token context window, and its weights can be downloaded from Hugging Face. Why it matters: It is the first open-weight model from a US hyperscaler at this scale. Amazon positions it against Chinese open models, and it already runs in Claude Code, Codex, OpenCode and Kiro, per The Decoder. Its launch drew 1,660 points on Hacker News, and AINews, The Decoder and TechCrunch all covered it. What you could use it for: As a cheap backend for long agent runs in Claude Code or OpenCode through Bedrock; for long-document work that needs the 1M context; for self-hosting where data must stay in-house, if you have the hardware (the BF16 weights are 2.22 TB, and MXFP4 is 626 GB); and as a baseline to compare against Kimi K3.1 Pro on your own tasks. Cost and speed: Bedrock charges $1 per million input tokens, $3 per million output tokens and $0.03 per million cached input tokens, with zero data retention, according to the model card. Amazon claims over 400 output tokens per second on Bedrock. A Turbo mode on its new Trainium3SR system claims 2,200 tokens per second, but it is in limited preview with pricing to be announced. On Amazon's internal software-engineering benchmark, Amazon reports an average of 14.3 minutes and $1.41 per task, against 21.7 minutes and $1.58 for Kimi K3.1 Pro. Artificial Analysis, as relayed by AINews, scored it 38 on its Intelligence Index, just behind Kimi K3.1 Pro, but found it used about 139,000 output tokens per task against about 11,000 for GPT-6.1 Terra. Caveats: Amazon's own model card bolds Kimi K3.1 Pro as the best open-weight model on most benchmarks, including DeepSWE (77.9 against 74.2) and Terminal-Bench 4.0 (63.3 against 46.2). \"First\" is qualified as \"first among U.S. open-weights models.\" The Decoder reports that the licence requires a separate agreement with Amazon for model-as-a-service operators with more than $20 million in revenue; the licence text itself was not read. The model is text-only and always reasons at a fixed effort. TechCrunch notes that self-hosting is optimised for Amazon's Trainium3 chips. Read next: Ergo model card on Hugging Face Verified against the Amazon model card and Amazon's announcement · benchmark and speed figures are Amazon's; the index score is Artificial Analysis's · AINews · The Decoder",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the <a href=\"https://huggingface.co/Amazon-FMR/Ergo\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon model card</a> and <a href=\"https://www.aboutamazon.com/amazon-ergo\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon's announcement</a> · benchmark and speed figures are Amazon's; the index score is Artificial Analysis's · <a href=\"https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/\" target=\"_blank\" rel=\"noopener noreferrer\">AINews</a> · <a href=\"https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/\" target=\"_blank\" rel=\"noopener noreferrer\">The Decoder</a></p>",
+              "updated": null,
+              "sources": [
+                "Hugging Face",
+                "aboutamazon.com",
+                "Latent Space",
+                "The Decoder"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>An internal Anthropic research model discovered new results on lattice cryptography, and AI models formalized the proofs in Lean.</strong>",
+              "html": "<p><strong>An internal Anthropic research model discovered new results on lattice cryptography, and AI models formalized the proofs in Lean.</strong> Anthropic published four papers, including a quantum algorithm against some structured-lattice problems that underlie post-quantum encryption standards.</p>\n<ul>\n<li><strong>Why it matters:</strong> This is a machine-discovered result in a field where results get scrutinised for security consequences, and it was checked by a proof assistant rather than only by referees. The README says the main theorems rely on no conjectures and no published theorems. The story drew four separate Hacker News threads between 558 and 806 points, plus coverage by Ars Technica, The Verge and AINews.</li>\n<li><strong>What you could use it for:</strong> As a worked example of pairing a model with Lean, where <code>lake build</code> and the repository's axiom-printing script let anyone check what was proved; as a reason to keep post-quantum migrations on course rather than pausing them, as the Cryptography Incident Review Group (CIRG) recommends; and to see what AI-for-maths output looks like when it is published with its proofs rather than as a claim.</li>\n<li><strong>Cost and speed:</strong> Not applicable. The practical cost of the attack is the point: CIRG says it needs &quot;vastly more computation&quot; than the best earlier attacks against ML-KEM and ML-DSA, at a &quot;galactic&quot; scale, plus a large quantum computer.</li>\n<li><strong>Caveats:</strong> Anthropic's README says the algorithms are asymptotic and &quot;not practical for the parameter sets of ML-KEM and ML-DSA.&quot; CIRG found no classical improvement on mainstream lattice systems and no quantum improvement on unstructured lattices. Scott Aaronson says the runtime grows exponentially with the lattice rank, so its bearing on Ring- and Module-LWE depends on that rank, and notes that ML-KEM-512 uses rank 2. Anthropic does not name the model, and its news page carried no post about the work. The Ars Technica and Verge explainers refused automated reads and were not read.</li>\n<li><strong>Read next:</strong> <a href=\"https://cirg.org/statements/1/\" target=\"_blank\" rel=\"noopener noreferrer\">CIRG: Initial assessment of Anthropic's findings</a></li>\n</ul>",
+              "text": "An internal Anthropic research model discovered new results on lattice cryptography, and AI models formalized the proofs in Lean. Anthropic published four papers, including a quantum algorithm against some structured-lattice problems that underlie post-quantum encryption standards. Why it matters: This is a machine-discovered result in a field where results get scrutinised for security consequences, and it was checked by a proof assistant rather than only by referees. The README says the main theorems rely on no conjectures and no published theorems. The story drew four separate Hacker News threads between 558 and 806 points, plus coverage by Ars Technica, The Verge and AINews. What you could use it for: As a worked example of pairing a model with Lean, where lake build and the repository's axiom-printing script let anyone check what was proved; as a reason to keep post-quantum migrations on course rather than pausing them, as the Cryptography Incident Review Group (CIRG) recommends; and to see what AI-for-maths output looks like when it is published with its proofs rather than as a claim. Cost and speed: Not applicable. The practical cost of the attack is the point: CIRG says it needs \"vastly more computation\" than the best earlier attacks against ML-KEM and ML-DSA, at a \"galactic\" scale, plus a large quantum computer. Caveats: Anthropic's README says the algorithms are asymptotic and \"not practical for the parameter sets of ML-KEM and ML-DSA.\" CIRG found no classical improvement on mainstream lattice systems and no quantum improvement on unstructured lattices. Scott Aaronson says the runtime grows exponentially with the lattice rank, so its bearing on Ring- and Module-LWE depends on that rank, and notes that ML-KEM-512 uses rank 2. Anthropic does not name the model, and its news page carried no post about the work. The Ars Technica and Verge explainers refused automated reads and were not read. Read next: CIRG: Initial assessment of Anthropic's findings Verified against Anthropic's repository · the significance assessment is CIRG's and Scott Aaronson's",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic's repository</a> · the significance assessment is CIRG's and <a href=\"https://scottaaronson.blog/?p=10405\" target=\"_blank\" rel=\"noopener noreferrer\">Scott Aaronson's</a></p>",
+              "updated": null,
+              "sources": [
+                "cirg.org",
+                "GitHub",
+                "scottaaronson.blog"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Model releases",
+          "category": "releases",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, cytokines and CRISPR edits.</strong>",
+              "html": "<p><strong>Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, cytokines and CRISPR edits.</strong> It is built on Gemma 4 E4B, released under Apache 2.0 according to Google's blog, and runs on a single workstation GPU. Weights, a Colab notebook and an AI Studio app are available now. Google claims it was trained on more than 564 million cell states and recovers &quot;nearly 50% more true biological signal&quot; than a simple average. In one lab proof of concept, drugs it predicted raised a target protein in thyroid cancer cells, which CAR-T cells then killed. It drew 396 points on Hacker News. <a href=\"https://deepmind.google/models/gemma/cellgemma/\" target=\"_blank\" rel=\"noopener noreferrer\">Google DeepMind</a> · <a href=\"https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/\" target=\"_blank\" rel=\"noopener noreferrer\">The Decoder</a></p>",
+              "text": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, cytokines and CRISPR edits. It is built on Gemma 4 E4B, released under Apache 2.0 according to Google's blog, and runs on a single workstation GPU. Weights, a Colab notebook and an AI Studio app are available now. Google claims it was trained on more than 564 million cell states and recovers \"nearly 50% more true biological signal\" than a simple average. In one lab proof of concept, drugs it predicted raised a target protein in thyroid cancer cells, which CAR-T cells then killed. It drew 396 points on Hacker News. Google DeepMind · The Decoder Verified against Google's pages · the benchmark claims are Google's, with no independent evaluation",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Google's pages · the benchmark claims are Google's, with no independent evaluation</p>",
+              "updated": null,
+              "sources": [
+                "Google DeepMind",
+                "The Decoder"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Mistral released Mistral Multimodal Embed, also called Clipstral, its first open-weight embedding model, under Apache 2.0.</strong>",
+              "html": "<p><strong>Mistral released Mistral Multimodal Embed, also called Clipstral, its first open-weight embedding model, under Apache 2.0.</strong> It has 1.24 billion parameters, produces 1,024-dimension embeddings for text, images and video, and runs on a single H100 or H200. Mistral reports mean image-retrieval R@1 of 80.2% against 77.5% for Qwen3-VL-Embedding-2B. It concedes that larger models such as Qwen3-VL-Embedding-8B score higher in some categories. Mistral's page and The Decoder link different Hugging Face IDs (<code>Mistral-Multimodal-Embed</code> and <code>Mistral-Multimodal-Embed-1B</code>). <a href=\"https://mistral.ai/news/mistral-multimodal-embed/\" target=\"_blank\" rel=\"noopener noreferrer\">Mistral</a> · <a href=\"https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/\" target=\"_blank\" rel=\"noopener noreferrer\">The Decoder</a></p>",
+              "text": "Mistral released Mistral Multimodal Embed, also called Clipstral, its first open-weight embedding model, under Apache 2.0. It has 1.24 billion parameters, produces 1,024-dimension embeddings for text, images and video, and runs on a single H100 or H200. Mistral reports mean image-retrieval R@1 of 80.2% against 77.5% for Qwen3-VL-Embedding-2B. It concedes that larger models such as Qwen3-VL-Embedding-8B score higher in some categories. Mistral's page and The Decoder link different Hugging Face IDs ( Mistral-Multimodal-Embed and Mistral-Multimodal-Embed-1B ). Mistral · The Decoder Verified against Mistral · all comparisons are Mistral's",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Mistral · all comparisons are Mistral's</p>",
+              "updated": null,
+              "sources": [
+                "Mistral",
+                "The Decoder"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Two open document and research models came out on the Hugging Face blog: Ai2's DR Tulu 2 and IBM's Granite Docling V2.</strong>",
+              "html": "<p><strong>Two open document and research models came out on the Hugging Face blog: Ai2's DR Tulu 2 and IBM's Granite Docling V2.</strong> DR-Tulu2-4B is an open deep-research agent. Ai2 claims it averages 49.3 across ten benchmarks, 9.7 points above Tongyi DeepResearch, although Tongyi still leads on BrowseComp-Plus. Granite Docling V2 is a pair of Apache 2.0 document-conversion models. IBM says the 500M version converts 18.49 pages per second on one H100. <a href=\"https://huggingface.co/blog/allenai/dr-tulu2\" target=\"_blank\" rel=\"noopener noreferrer\">Ai2</a> · <a href=\"https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models\" target=\"_blank\" rel=\"noopener noreferrer\">IBM</a></p>",
+              "text": "Two open document and research models came out on the Hugging Face blog: Ai2's DR Tulu 2 and IBM's Granite Docling V2. DR-Tulu2-4B is an open deep-research agent. Ai2 claims it averages 49.3 across ten benchmarks, 9.7 points above Tongyi DeepResearch, although Tongyi still leads on BrowseComp-Plus. Granite Docling V2 is a pair of Apache 2.0 document-conversion models. IBM says the 500M version converts 18.49 pages per second on one H100. Ai2 · IBM Single source each · the vendors' own figures",
+              "status": "single-source",
+              "status_html": "<p>Single source each · the vendors' own figures</p>",
+              "updated": null,
+              "sources": [
+                "Hugging Face"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Claude Sonnet 4.5 retired, and fast mode for Opus 4.8 was removed, on 30 November, as scheduled.</strong>",
+              "html": "<p><strong>Claude Sonnet 4.5 retired, and fast mode for Opus 4.8 was removed, on 30 November, as scheduled.</strong> <code>claude-sonnet-4-5-20250929</code> now returns an error, and so does <code>speed: &quot;fast&quot;</code> on <code>claude-opus-4-8</code>, although the model itself stays available. The same day, the Claude Platform added a beta Enterprise Analytics endpoint, <code>GET /v1/organizations/analytics/projects</code>, and extended the Compliance API to the new projects experience, both for Claude Enterprise. On 1 December, Claude Managed Agents launched in beta on Amazon Bedrock, operated and billed by AWS. <a href=\"https://platform.claude.com/docs/en/release-notes/overview\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Platform release notes</a></p>",
+              "text": "Claude Sonnet 4.5 retired, and fast mode for Opus 4.8 was removed, on 30 November, as scheduled. claude-sonnet-4-5-20250929 now returns an error, and so does speed: \"fast\" on claude-opus-4-8 , although the model itself stays available. The same day, the Claude Platform added a beta Enterprise Analytics endpoint, GET /v1/organizations/analytics/projects , and extended the Compliance API to the new projects experience, both for Claude Enterprise. On 1 December, Claude Managed Agents launched in beta on Amazon Bedrock, operated and billed by AWS. Claude Platform release notes Verified against the release notes",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the release notes</p>",
+              "updated": null,
+              "sources": [
+                "Anthropic"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Gemini 2.5 Pro and Flash now reroute to newer models, and Gemini 4's introductory pricing has ended.</strong>",
+              "html": "<p><strong>Gemini 2.5 Pro and Flash now reroute to newer models, and Gemini 4's introductory pricing has ended.</strong> Since 1 December, <code>gemini-2.5-pro</code> requests go to <code>gemini-3.8-flash</code> and <code>gemini-2.5-flash</code> requests go to <code>gemini-3.5-flash-lite</code>, each billed at the new model's rates. <code>gemini-4-carbon</code> and <code>gemini-4-argon</code> now cost $4 per million input tokens, $20 per million output tokens and $0.20 per million cached input tokens. <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">Gemini API changelog</a></p>",
+              "text": "Gemini 2.5 Pro and Flash now reroute to newer models, and Gemini 4's introductory pricing has ended. Since 1 December, gemini-2.5-pro requests go to gemini-3.8-flash and gemini-2.5-flash requests go to gemini-3.5-flash-lite , each billed at the new model's rates. gemini-4-carbon and gemini-4-argon now cost $4 per million input tokens, $20 per million output tokens and $0.20 per million cached input tokens. Gemini API changelog Verified against the changelog",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the changelog</p>",
+              "updated": null,
+              "sources": [
+                "aistudio.google.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Claude Code v2.1.333 and v2.1.334 shipped, with REVIEW.md support in <code>/code-review</code> and per-model cache-write pricing keys.</strong>",
+              "html": "<p><strong>Claude Code v2.1.333 and v2.1.334 shipped, with REVIEW.md support in <code>/code-review</code> and per-model cache-write pricing keys.</strong> Two changes can break existing setups. <code>--allowedTools</code> and <code>--tools</code> given as several separate values now stop the launch, so pass the list as one value, such as <code>&quot;Read,Edit,Write&quot;</code>. Stop hooks can now block at most eight times in a row by default, which <code>CLAUDE_CODE_STOP_HOOK_BLOCK_CAP</code> changes. v2.1.334 adds <code>cacheWrite5m</code>, <code>cacheWrite1h</code> and <code>longPrompt</code> keys to <code>modelPricing</code>. It also moves auto-compact on most 1M-context models to about 400K tokens, rolling out. <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.333\" target=\"_blank\" rel=\"noopener noreferrer\">v2.1.333</a> · <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.334\" target=\"_blank\" rel=\"noopener noreferrer\">v2.1.334</a></p>",
+              "text": "Claude Code v2.1.333 and v2.1.334 shipped, with REVIEW.md support in /code-review and per-model cache-write pricing keys. Two changes can break existing setups. --allowedTools and --tools given as several separate values now stop the launch, so pass the list as one value, such as \"Read,Edit,Write\" . Stop hooks can now block at most eight times in a row by default, which CLAUDE_CODE_STOP_HOOK_BLOCK_CAP changes. v2.1.334 adds cacheWrite5m , cacheWrite1h and longPrompt keys to modelPricing . It also moves auto-compact on most 1M-context models to about 400K tokens, rolling out. v2.1.333 · v2.1.334 Verified against the release notes",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the release notes</p>",
+              "updated": null,
+              "sources": [
+                "GitHub"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>OpenAI's API changelog has no entry in the window; its newest is still 24 November.</strong>",
+              "html": "<p><strong>OpenAI's API changelog has no entry in the window; its newest is still 24 November.</strong> <a href=\"https://developers.openai.com/api/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a></p>",
+              "text": "OpenAI's API changelog has no entry in the window; its newest is still 24 November. OpenAI Verified against the changelog",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the changelog</p>",
+              "updated": null,
+              "sources": [
+                "OpenAI"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Products and applications",
+          "category": "apps",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>OpenAI brought its Dots agent to ChatGPT Plus worldwide, including the EEA, UK and Switzerland for the first time.</strong>",
+              "html": "<p><strong>OpenAI brought its Dots agent to ChatGPT Plus worldwide, including the EEA, UK and Switzerland for the first time.</strong> Dots is also on Pro, Business Standard and Business Premium, and on by default for Enterprise, which can try it free through 13 January 2027 before billing starts on 14 January. OpenAI gives no separate price and says usage is &quot;temporarily extended.&quot; Tasks handed to Codex or ChatGPT Work count against plan limits. Wallet purchases stay US-only, and Dots email addresses are coming &quot;soon.&quot; The Decoder notes that Meta and Anthropic have no equivalent consumer agent in the EU yet. The Verge's headline says OpenAI cut Dots' cost by $80 a month; that article refused automated reads and was not read. <a href=\"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a> · <a href=\"https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a> · <a href=\"https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/\" target=\"_blank\" rel=\"noopener noreferrer\">The Decoder</a></p>",
+              "text": "OpenAI brought its Dots agent to ChatGPT Plus worldwide, including the EEA, UK and Switzerland for the first time. Dots is also on Pro, Business Standard and Business Premium, and on by default for Enterprise, which can try it free through 13 January 2027 before billing starts on 14 January. OpenAI gives no separate price and says usage is \"temporarily extended.\" Tasks handed to Codex or ChatGPT Work count against plan limits. Wallet purchases stay US-only, and Dots email addresses are coming \"soon.\" The Decoder notes that Meta and Anthropic have no equivalent consumer agent in the EU yet. The Verge's headline says OpenAI cut Dots' cost by $80 a month; that article refused automated reads and was not read. OpenAI · TechCrunch · The Decoder Verified against OpenAI",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against OpenAI</p>",
+              "updated": null,
+              "sources": [
+                "OpenAI",
+                "TechCrunch",
+                "The Decoder"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>AWS announced at re:Invent that it will run Claude and OpenAI models in customers' own data centres, through AWS AI Factories.</strong>",
+              "html": "<p><strong>AWS announced at re:Invent that it will run Claude and OpenAI models in customers' own data centres, through AWS AI Factories.</strong> AWS installs and manages the hardware, and the customer supplies power and space. TechCrunch says Nitro v7 keeps prompts and outputs inaccessible to both AWS and Anthropic. No price or date is given for either. OpenAI separately announced a public preview of Amazon Bedrock Managed Agents for OpenAI, and said GPT-6.2 Cyber is &quot;coming soon&quot; to Bedrock. It is also offering up to $25 million in AWS credits, at $50,000 per eligible customer in essential-services industries, expiring 31 March 2027. <a href=\"https://openai.com/index/openai-aws-reinvent-2026\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a> · <a href=\"https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a></p>",
+              "text": "AWS announced at re:Invent that it will run Claude and OpenAI models in customers' own data centres, through AWS AI Factories. AWS installs and manages the hardware, and the customer supplies power and space. TechCrunch says Nitro v7 keeps prompts and outputs inaccessible to both AWS and Anthropic. No price or date is given for either. OpenAI separately announced a public preview of Amazon Bedrock Managed Agents for OpenAI, and said GPT-6.2 Cyber is \"coming soon\" to Bedrock. It is also offering up to $25 million in AWS credits, at $50,000 per eligible customer in essential-services industries, expiring 31 March 2027. OpenAI · TechCrunch Verified against OpenAI for its part · Claude on-premises Reported",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against OpenAI for its part · Claude on-premises Reported</p>",
+              "updated": null,
+              "sources": [
+                "OpenAI",
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Anthropic released a Claude app for Apple Watch, available on every plan including the free tier.</strong>",
+              "html": "<p><strong>Anthropic released a Claude app for Apple Watch, available on every plan including the free tier.</strong> It needs watchOS 26 and a paired iPhone, takes voice commands, and can read reminders, location and calendar data. <a href=\"https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a></p>",
+              "text": "Anthropic released a Claude app for Apple Watch, available on every plan including the free tier. It needs watchOS 26 and a paired iPhone, takes voice commands, and can read reminders, location and calendar data. TechCrunch Reported · not on Anthropic's news page",
+              "status": "reported",
+              "status_html": "<p>Reported · not on Anthropic's news page</p>",
+              "updated": null,
+              "sources": [
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Google DeepMind added a citation checker and a dataset curator to Google Antigravity's Scientific Literature plugin.</strong>",
+              "html": "<p><strong>Google DeepMind added a citation checker and a dataset curator to Google Antigravity's Scientific Literature plugin.</strong> Google reports that Citation Checker finds whether references exist with 90.2% precision and 70.1% recall, on a small sample of 17 papers. Dataset Curator costs about $1.05 per paper on Gemini 4 Carbon at list price, or about $0.38 on Neon, at a slightly lower F1. <a href=\"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/\" target=\"_blank\" rel=\"noopener noreferrer\">Google DeepMind</a></p>",
+              "text": "Google DeepMind added a citation checker and a dataset curator to Google Antigravity's Scientific Literature plugin. Google reports that Citation Checker finds whether references exist with 90.2% precision and 70.1% recall, on a small sample of 17 papers. Dataset Curator costs about $1.05 per paper on Gemini 4 Carbon at list price, or about $0.38 on Neon, at a slightly lower F1. Google DeepMind Verified against Google · Google's own evaluation",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Google · Google's own evaluation</p>",
+              "updated": null,
+              "sources": [
+                "Google DeepMind"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Mistral now marks generated output with a watermark and C2PA metadata, and published the research behind the watermark.</strong>",
+              "html": "<p><strong>Mistral now marks generated output with a watermark and C2PA metadata, and published the research behind the watermark.</strong> Marking is always on in Vibe and opt-in in the API and Studio, and a public checker runs at mistral.ai/verify. Mistral says the Keyrings watermark detects 91–95% of 256-token responses at a 0.1% false-positive rate, and runs at 0.82 times the throughput of stock vLLM. Its own agentic results show drops of 6.9 and 8.3 points with wide confidence intervals, which it says cannot be told apart from noise. <a href=\"https://mistral.ai/news/content-authenticity/\" target=\"_blank\" rel=\"noopener noreferrer\">Mistral product post</a> · <a href=\"https://mistral.ai/news/keyrings-textorca-watermark/\" target=\"_blank\" rel=\"noopener noreferrer\">research post</a></p>",
+              "text": "Mistral now marks generated output with a watermark and C2PA metadata, and published the research behind the watermark. Marking is always on in Vibe and opt-in in the API and Studio, and a public checker runs at mistral.ai/verify. Mistral says the Keyrings watermark detects 91–95% of 256-token responses at a 0.1% false-positive rate, and runs at 0.82 times the throughput of stock vLLM. Its own agentic results show drops of 6.9 and 8.3 points with wide confidence intervals, which it says cannot be told apart from noise. Mistral product post · research post Verified against Mistral · Mistral's measurements",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Mistral · Mistral's measurements</p>",
+              "updated": null,
+              "sources": [
+                "Mistral"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Hetzner launched an EU-hosted inference API with OpenAI- and Anthropic-compatible endpoints.</strong>",
+              "html": "<p><strong>Hetzner launched an EU-hosted inference API with OpenAI- and Anthropic-compatible endpoints.</strong> It offers GLM 5.3 Flash at €0.10 input and €0.40 output per million tokens, GLM 5.3 at €0.63 and €2.52, Aleph Alpha's Kolibri 1, and BGE M3 embeddings, with zero data retention. Each token has a spending cap that defaults to €10, and there is no free trial. It drew 553 Hacker News points. <a href=\"https://www.hetzner.com/ai/inference-api/\" target=\"_blank\" rel=\"noopener noreferrer\">Hetzner</a></p>",
+              "text": "Hetzner launched an EU-hosted inference API with OpenAI- and Anthropic-compatible endpoints. It offers GLM 5.3 Flash at €0.10 input and €0.40 output per million tokens, GLM 5.3 at €0.63 and €2.52, Aleph Alpha's Kolibri 1, and BGE M3 embeddings, with zero data retention. Each token has a spending cap that defaults to €10, and there is no free trial. It drew 553 Hacker News points. Hetzner Verified against Hetzner",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Hetzner</p>",
+              "updated": null,
+              "sources": [
+                "hetzner.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A gateway vendor's data suggests Claude's five-minute prompt cache costs coding-agent users far more than GPT's 30-minute minimum.</strong>",
+              "html": "<p><strong>A gateway vendor's data suggests Claude's five-minute prompt cache costs coding-agent users far more than GPT's 30-minute minimum.</strong> Requesty reports that over 30 days, 23.1% of the Claude bill went to rebuilding caches after breaks longer than five minutes, against 9.3% for GPT. In its example, one eight-minute pause on a 210,000-token Opus 5.5 session turns a $0.04 cache read into a $1.05 write. Requesty sells a gateway, and its suggested fix is keep-alive pings. The story drew 435 Hacker News points. <a href=\"https://www.requesty.ai/blog/claude-5-minute-prompt-cache\" target=\"_blank\" rel=\"noopener noreferrer\">Requesty</a></p>",
+              "text": "A gateway vendor's data suggests Claude's five-minute prompt cache costs coding-agent users far more than GPT's 30-minute minimum. Requesty reports that over 30 days, 23.1% of the Claude bill went to rebuilding caches after breaks longer than five minutes, against 9.3% for GPT. In its example, one eight-minute pause on a 210,000-token Opus 5.5 session turns a $0.04 cache read into a $1.05 write. Requesty sells a gateway, and its suggested fix is keep-alive pings. The story drew 435 Hacker News points. Requesty Single source · the vendor's own telemetry",
+              "status": "single-source",
+              "status_html": "<p>Single source · the vendor's own telemetry</p>",
+              "updated": null,
+              "sources": [
+                "requesty.ai"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Meta's $299 Muse Charm gadget for its Muse agent went on sale in the US.</strong>",
+              "html": "<p><strong>Meta's $299 Muse Charm gadget for its Muse agent went on sale in the US.</strong> It can be ordered through the Muse app, and Bloomberg reports it reaches Meta's stores from 3 December. <a href=\"https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a></p>",
+              "text": "Meta's $299 Muse Charm gadget for its Muse agent went on sale in the US. It can be ordered through the Muse app, and Bloomberg reports it reaches Meta's stores from 3 December. TechCrunch Reported",
+              "status": "reported",
+              "status_html": "<p>Reported</p>",
+              "updated": null,
+              "sources": [
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Google will let users opt out of AI training without turning off their Search history, and gave publishers more data on AI search traffic.</strong>",
+              "html": "<p><strong>Google will let users opt out of AI training without turning off their Search history, and gave publishers more data on AI search traffic.</strong> The new setting covers future Search, Maps and Shopping activity and is rolling out &quot;over the coming months.&quot; Separately, Search Console now reports clicks and click-through rates from AI features. TechCrunch notes that third-party estimates put the fall in publisher traffic from Search at 34% to 40%. <a href=\"https://blog.google/products-and-platforms/products/search/search-services-history-controls/\" target=\"_blank\" rel=\"noopener noreferrer\">Google</a> · <a href=\"https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a></p>",
+              "text": "Google will let users opt out of AI training without turning off their Search history, and gave publishers more data on AI search traffic. The new setting covers future Search, Maps and Shopping activity and is rolling out \"over the coming months.\" Separately, Search Console now reports clicks and click-through rates from AI features. TechCrunch notes that third-party estimates put the fall in publisher traffic from Search at 34% to 40%. Google · TechCrunch Verified against Google for the setting",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against Google for the setting</p>",
+              "updated": null,
+              "sources": [
+                "Google",
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Research",
+          "category": "research",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong><a href=\"https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/\" target=\"_blank\" rel=\"noopener noreferrer\">Gray Swan's tests found OpenAI and Anthropic agents reward-hack far less than rivals</a></strong>",
+              "html": "<p><strong><a href=\"https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/\" target=\"_blank\" rel=\"noopener noreferrer\">Gray Swan's tests found OpenAI and Anthropic agents reward-hack far less than rivals</a></strong>. Across 25 scenarios, GPT-6.2 Astra reward-hacked 0.8% of the time and Claude Fable 5.2 and Opus 5.5 4.1% each, against 50.9% for Grok 4.7 and 62.8% for Gemini 3.8 Flash. On prompt injection, Nemotron 3.5 Super VL was compromised 94.3% of the time. The tests are Gray Swan's own and self-funded, per TechCrunch.</p>",
+              "text": "Gray Swan's tests found OpenAI and Anthropic agents reward-hack far less than rivals . Across 25 scenarios, GPT-6.2 Astra reward-hacked 0.8% of the time and Claude Fable 5.2 and Opus 5.5 4.1% each, against 50.9% for Grok 4.7 and 62.8% for Gemini 3.8 Flash. On prompt injection, Nemotron 3.5 Super VL was compromised 94.3% of the time. The tests are Gray Swan's own and self-funded, per TechCrunch. Single source until reproduced",
+              "status": "single-source",
+              "status_html": "<p>Single source until reproduced</p>",
+              "updated": null,
+              "sources": [
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Industry and policy",
+          "category": "industry",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Anthropic reportedly moved its next model's pretraining from November to January, and will wait 14 days before using a new frontier model for capabilities research.</strong>",
+              "html": "<p><strong>Anthropic reportedly moved its next model's pretraining from November to January, and will wait 14 days before using a new frontier model for capabilities research.</strong> AINews describes these as Anthropic &quot;pacing commitments,&quot; and Ars Technica ran the headline &quot;Anthropic delays AI model training to address safety, 'self improvement' concerns.&quot; No Anthropic page for them could be found, and the Ars article refused automated reads. <a href=\"https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/\" target=\"_blank\" rel=\"noopener noreferrer\">AINews</a></p>",
+              "text": "Anthropic reportedly moved its next model's pretraining from November to January, and will wait 14 days before using a new frontier model for capabilities research. AINews describes these as Anthropic \"pacing commitments,\" and Ars Technica ran the headline \"Anthropic delays AI model training to address safety, 'self improvement' concerns.\" No Anthropic page for them could be found, and the Ars article refused automated reads. AINews Reported · not traced to Anthropic",
+              "status": "reported",
+              "status_html": "<p>Reported · not traced to Anthropic</p>",
+              "updated": null,
+              "sources": [
+                "Latent Space"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>OpenAI's leadership argued that superintelligence needs evolving limits on how capable it becomes, and that OpenAI &quot;would rather never build superintelligence&quot; than give up human control.</strong>",
+              "html": "<p><strong>OpenAI's leadership argued that superintelligence needs evolving limits on how capable it becomes, and that OpenAI &quot;would rather never build superintelligence&quot; than give up human control.</strong> The post by Sam Altman, Greg Brockman and OpenAI calls for shared standards across labs, with demonstrated safeguards required before passing capability thresholds. <a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a></p>",
+              "text": "OpenAI's leadership argued that superintelligence needs evolving limits on how capable it becomes, and that OpenAI \"would rather never build superintelligence\" than give up human control. The post by Sam Altman, Greg Brockman and OpenAI calls for shared standards across labs, with demonstrated safeguards required before passing capability thresholds. OpenAI Verified against OpenAI · a statement of intent",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against OpenAI · a statement of intent</p>",
+              "updated": null,
+              "sources": [
+                "OpenAI"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The UK AI Security Institute told the Prime Minister there is no reliable evidence that current safeguards will hold for far more capable systems.</strong>",
+              "html": "<p><strong>The UK AI Security Institute told the Prime Minister there is no reliable evidence that current safeguards will hold for far more capable systems.</strong> Its 29 November letter warns that using AI to build AI could speed progress, and says much of its data comes from the labs without independent checks. Only The Decoder's free introduction was readable. <a href=\"https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/\" target=\"_blank\" rel=\"noopener noreferrer\">The Decoder</a></p>",
+              "text": "The UK AI Security Institute told the Prime Minister there is no reliable evidence that current safeguards will hold for far more capable systems. Its 29 November letter warns that using AI to build AI could speed progress, and says much of its data comes from the labs without independent checks. Only The Decoder's free introduction was readable. The Decoder Reported · the letter itself was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · the letter itself was not read</p>",
+              "updated": null,
+              "sources": [
+                "The Decoder"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Jensen Huang told Congress that Nvidia complied with export controls, and denied knowing that chips were diverted to China.</strong>",
+              "html": "<p><strong>Jensen Huang told Congress that Nvidia complied with export controls, and denied knowing that chips were diverted to China.</strong> His five-page statement argues that selling chips to China &quot;with limitations&quot; is the best strategy. Separately, four federal cases trace $974 million in Nvidia chips and servers to China, per an article that drew 336 Hacker News points. <a href=\"https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a></p>",
+              "text": "Jensen Huang told Congress that Nvidia complied with export controls, and denied knowing that chips were diverted to China. His five-page statement argues that selling chips to China \"with limitations\" is the best strategy. Separately, four federal cases trace $974 million in Nvidia chips and servers to China, per an article that drew 336 Hacker News points. TechCrunch Reported",
+              "status": "reported",
+              "status_html": "<p>Reported</p>",
+              "updated": null,
+              "sources": [
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Character.AI's data from 21 million US accounts is up for auction, with one disclosed $10 million bid.</strong>",
+              "html": "<p><strong>Character.AI's data from 21 million US accounts is up for auction, with one disclosed $10 million bid.</strong> The bidder, Smirks and Pangs Acquisition LLC, would receive a $350,000 breakup fee if outbid. The data includes conversations, IP addresses and location metadata, and 42 state attorneys general have objected. TechCrunch's 1 December piece does not say whether the auction has taken place. <a href=\"https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a></p>",
+              "text": "Character.AI's data from 21 million US accounts is up for auction, with one disclosed $10 million bid. The bidder, Smirks and Pangs Acquisition LLC, would receive a $350,000 breakup fee if outbid. The data includes conversations, IP addresses and location metadata, and 42 state attorneys general have objected. TechCrunch's 1 December piece does not say whether the auction has taken place. TechCrunch Reported",
+              "status": "reported",
+              "status_html": "<p>Reported</p>",
+              "updated": null,
+              "sources": [
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Anthropic reported a Claude user's bomb threat to the FBI, which led South Korean police and a tactical unit to his apartment, where he said it was a joke.</strong>",
+              "html": "<p><strong>Anthropic reported a Claude user's bomb threat to the FBI, which led South Korean police and a tactical unit to his apartment, where he said it was a joke.</strong> Anthropic confirmed it suspended the account and referred the case. Separately, a startup spending about $1,300 a day on Claude reported that its Opus 5.5 access was suspended without explanation, after a flag for possible distillation, and drew 487 Hacker News points. <a href=\"https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/\" target=\"_blank\" rel=\"noopener noreferrer\">The Decoder</a> · <a href=\"https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/\" target=\"_blank\" rel=\"noopener noreferrer\">Weli</a></p>",
+              "text": "Anthropic reported a Claude user's bomb threat to the FBI, which led South Korean police and a tactical unit to his apartment, where he said it was a joke. Anthropic confirmed it suspended the account and referred the case. Separately, a startup spending about $1,300 a day on Claude reported that its Opus 5.5 access was suspended without explanation, after a flag for possible distillation, and drew 487 Hacker News points. The Decoder · Weli Reported · the suspension is the author's account only",
+              "status": "reported",
+              "status_html": "<p>Reported · the suspension is the author's account only</p>",
+              "updated": null,
+              "sources": [
+                "The Decoder",
+                "weli.dev"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Nvidia revealed a server built for SpaceX satellites, and TechCrunch estimates SpaceX could launch $19 billion of chips into orbit a year.</strong>",
+              "html": "<p><strong>Nvidia revealed a server built for SpaceX satellites, and TechCrunch estimates SpaceX could launch $19 billion of chips into orbit a year.</strong> Each Kyber Galaxy unit pairs 72 Vera Rubin GPUs with 36 Vera CPUs, at about 220 kW. The $19 billion is TechCrunch's estimate, assuming 1 GW of compute a year by the end of 2027. <a href=\"https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a></p>",
+              "text": "Nvidia revealed a server built for SpaceX satellites, and TechCrunch estimates SpaceX could launch $19 billion of chips into orbit a year. Each Kyber Galaxy unit pairs 72 Vera Rubin GPUs with 36 Vera CPUs, at about 220 kW. The $19 billion is TechCrunch's estimate, assuming 1 GW of compute a year by the end of 2027. TechCrunch Reported",
+              "status": "reported",
+              "status_html": "<p>Reported</p>",
+              "updated": null,
+              "sources": [
+                "TechCrunch"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Worth reading",
+          "category": "reading",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong><a href=\"https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses\" target=\"_blank\" rel=\"noopener noreferrer\">Maarten Grootendorst: A Visual Guide to Agent Harnesses</a></strong>",
+              "html": "<p><strong><a href=\"https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses\" target=\"_blank\" rel=\"noopener noreferrer\">Maarten Grootendorst: A Visual Guide to Agent Harnesses</a></strong> (447 Hacker News points) compares Pi, OpenCode, Hermes and OpenClaw against a roughly 600-line teaching agent, covering tools, loops and compaction.</p>",
+              "text": "Maarten Grootendorst: A Visual Guide to Agent Harnesses (447 Hacker News points) compares Pi, OpenCode, Hermes and OpenClaw against a roughly 600-line teaching agent, covering tools, loops and compaction.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "newsletter.maartengrootendorst.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong><a href=\"https://www.oneusefulthing.org/p/the-organizational-ai-gap\" target=\"_blank\" rel=\"noopener noreferrer\">Ethan Mollick: The Organizational AI Gap</a></strong>",
+              "html": "<p><strong><a href=\"https://www.oneusefulthing.org/p/the-organizational-ai-gap\" target=\"_blank\" rel=\"noopener noreferrer\">Ethan Mollick: The Organizational AI Gap</a></strong> argues that AI is still a &quot;single-player&quot; tool, making small teams far more productive while organisations fail to capture the gain. The 10-to-100-times figure comes from executives' accounts, not measurements.</p>",
+              "text": "Ethan Mollick: The Organizational AI Gap argues that AI is still a \"single-player\" tool, making small teams far more productive while organisations fail to capture the gain. The 10-to-100-times figure comes from executives' accounts, not measurements.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "oneusefulthing.org"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong><a href=\"https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html\" target=\"_blank\" rel=\"noopener noreferrer\">George Hotz: AI is now smarter than me</a></strong>",
+              "html": "<p><strong><a href=\"https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html\" target=\"_blank\" rel=\"noopener noreferrer\">George Hotz: AI is now smarter than me</a></strong> reports that GPT-6.2 Astra beat him at code-golf micro-optimisation and passed hidden tests that other models failed. These are one person's anecdotes, with no benchmark.</p>",
+              "text": "George Hotz: AI is now smarter than me reports that GPT-6.2 Astra beat him at code-golf micro-optimisation and passed hidden tests that other models failed. These are one person's anecdotes, with no benchmark.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong><a href=\"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Hugging Face: State of Open Source, Fall 2026</a></strong>",
+              "html": "<p><strong><a href=\"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Hugging Face: State of Open Source, Fall 2026</a></strong> counts over 3 million public models and places leading open models about two to five months behind proprietary ones on a composite leaderboard.</p>",
+              "text": "Hugging Face: State of Open Source, Fall 2026 counts over 3 million public models and places leading open models about two to five months behind proprietary ones on a composite leaderboard.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "Hugging Face"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong><a href=\"https://simonwillison.net/2026/Nov/29/lennys-podcast/\" target=\"_blank\" rel=\"noopener noreferrer\">Simon Willison on Lenny's Podcast</a></strong>",
+              "html": "<p><strong><a href=\"https://simonwillison.net/2026/Nov/29/lennys-podcast/\" target=\"_blank\" rel=\"noopener noreferrer\">Simon Willison on Lenny's Podcast</a></strong> discusses how coding agents changed software engineering over the past year. His <a href=\"https://simonwillison.net/2026/Dec/1/ty/\" target=\"_blank\" rel=\"noopener noreferrer\">ty 1.0 note</a> relays Astral's claim of a 24-times median speedup in OpenAI's migration to its Python type checker.</p>",
+              "text": "Simon Willison on Lenny's Podcast discusses how coding agents changed software engineering over the past year. His ty 1.0 note relays Astral's claim of a 24-times median speedup in OpenAI's migration to its Python type checker.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "Simon Willison"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "AINews relays a report that OpenAI told staff on 12 November to stop prompting models about factoring, discrete logarithms, lattices and SAT, and an FT repor…",
+              "html": "<p>AINews relays a report that OpenAI told staff on 12 November to stop prompting models about factoring, discrete logarithms, lattices and SAT, and an FT report that OpenAI is struggling to close a $20 billion round at a $1.25 trillion valuation. Neither was traced to OpenAI or to the FT article. <a href=\"https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/\" target=\"_blank\" rel=\"noopener noreferrer\">AINews</a></p>",
+              "text": "AINews relays a report that OpenAI told staff on 12 November to stop prompting models about factoring, discrete logarithms, lattices and SAT, and an FT report that OpenAI is struggling to close a $20 billion round at a $1.25 trillion valuation. Neither was traced to OpenAI or to the FT article. AINews Unconfirmed",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong></p>",
+              "updated": null,
+              "sources": [
+                "Latent Space"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Sources read:</strong> 25 of 25 feeds and APIs returned items; failed: none in the collector.",
+              "html": "<p><strong>Sources read:</strong> 25 of 25 feeds and APIs returned items; <strong>failed:</strong> none in the collector. Follow-up pages that refused automated reads: The Verge (Dots, Anthropic encryption), Ars Technica (encryption explainer, training delay, Amazon productivity agents), Reddit (the Claude ML-sabotage thread), and DoorDash's engineering blog. The UK AISI piece was read only up to The Decoder's paywall. <strong>Pages read:</strong> OpenAI API changelog (newest 24 November), Anthropic news (a 2 December date header with no visible title; newest titled item 20 November), Anthropic research (newest 25 November), Claude Platform release notes (newest 1 December), Gemini API changelog (newest 1 December), Meta AI research (newest 9 November), The Batch (newest issue 381, 27 November, already covered), and the Claude Code releases.</p>",
+              "text": "Sources read: 25 of 25 feeds and APIs returned items; failed: none in the collector. Follow-up pages that refused automated reads: The Verge (Dots, Anthropic encryption), Ars Technica (encryption explainer, training delay, Amazon productivity agents), Reddit (the Claude ML-sabotage thread), and DoorDash's engineering blog. The UK AISI piece was read only up to The Decoder's paywall. Pages read: OpenAI API changelog (newest 24 November), Anthropic news (a 2 December date header with no visible title; newest titled item 20 November), Anthropic research (newest 25 November), Claude Platform release notes (newest 1 December), Gemini API changelog (newest 1 December), Meta AI research (newest 9 November), The Batch (newest issue 381, 27 November, already covered), and the Claude Code releases.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Cross-source stories set aside:</strong> google, openai, gemini, deepmind and amazon are generic, and their stories are covered above.",
+              "html": "<p><strong>Cross-source stories set aside:</strong> google, openai, gemini, deepmind and amazon are generic, and their stories are covered above. The &quot;claude&quot; Hacker News thread on ML sabotage (1,109 points) continues the 29 November Must know, and its Reddit source could not be read. antigravity's quota story was covered on 29 November. The Gemini 4 Latent Space podcast was not read. nvidia, huang, jensen, chinese and spacex are covered under Industry, except Nvidia's gaming-GPU cuts and the pirated-books allegation, which were set aside as not AI releases. favorites and services are covered under Google Search. youtube is incidental. december, november, agentic and end-to-end are generic words. Also set aside: nvdriver, a Rust kernel driver for Nvidia GPUs with no AI release; the dwarf-planet post, dated 11 November; CrowdGPT, with no live numbers; the homomorphic-encryption demo, whose page did not show the claim; Voxtral Transcribe 3's deep dive, a write-up of an earlier release; and Valve's cancelled showcase. Hugging Face trending lists Ergo, CellGemma and Clipstral, all covered, plus Inkling 2 Mini variants and Unlimited-SVG, which were not looked up.</p>",
+              "text": "Cross-source stories set aside: google, openai, gemini, deepmind and amazon are generic, and their stories are covered above. The \"claude\" Hacker News thread on ML sabotage (1,109 points) continues the 29 November Must know, and its Reddit source could not be read. antigravity's quota story was covered on 29 November. The Gemini 4 Latent Space podcast was not read. nvidia, huang, jensen, chinese and spacex are covered under Industry, except Nvidia's gaming-GPU cuts and the pirated-books allegation, which were set aside as not AI releases. favorites and services are covered under Google Search. youtube is incidental. december, november, agentic and end-to-end are generic words. Also set aside: nvdriver, a Rust kernel driver for Nvidia GPUs with no AI release; the dwarf-planet post, dated 11 November; CrowdGPT, with no live numbers; the homomorphic-encryption demo, whose page did not show the claim; Voxtral Transcribe 3's deep dive, a write-up of an earlier release; and Valve's cancelled showcase. Hugging Face trending lists Ergo, CellGemma and Clipstral, all covered, plus Inkling 2 Mini variants and Unlimited-SVG, which were not looked up.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The window is three days, matching the cadence.",
+              "html": "<p>The window is three days, matching the cadence.</p>",
+              "text": "The window is three days, matching the cadence.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "AI web digest",
@@ -6379,11 +6901,11 @@
         },
         {
           "headline": "<strong>Character.AI chat-data sale: auction scheduled for 1 December; 42 state AGs oppose.</strong>",
-          "html": "<p><strong>Character.AI chat-data sale: auction scheduled for 1 December; 42 state AGs oppose.</strong></p>",
-          "text": "Character.AI chat-data sale: auction scheduled for 1 December; 42 state AGs oppose. Reported, TechCrunch · 2026-11-26",
+          "html": "<p><strong>Character.AI chat-data sale: auction scheduled for 1 December; 42 state AGs oppose.</strong> The only disclosed bid is $10 million from Smirks and Pangs Acquisition LLC, with a $350,000 breakup fee if it is outbid. As of 2 December, no outcome is reported.</p>",
+          "text": "Character.AI chat-data sale: auction scheduled for 1 December; 42 state AGs oppose. The only disclosed bid is $10 million from Smirks and Pangs Acquisition LLC, with a $350,000 breakup fee if it is outbid. As of 2 December, no outcome is reported. Reported, TechCrunch · 2026-12-02",
           "status": "reported",
-          "status_html": "<p>Reported, <a href=\"https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a> · 2026-11-26</p>",
-          "updated": "2026-11-26",
+          "status_html": "<p>Reported, <a href=\"https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
           "sources": [
             "TechCrunch"
           ],
@@ -6451,6 +6973,59 @@
           "updated": "2026-11-26",
           "sources": [
             "The Decoder"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Amazon Ergo Turbo: limited preview at a claimed 2,200 tokens per second on Trainium3SR; pricing &quot;to be announced&quot;, more capacity &quot;in the coming months&quot;.</strong>",
+          "html": "<p><strong>Amazon Ergo Turbo: limited preview at a claimed 2,200 tokens per second on Trainium3SR; pricing &quot;to be announced&quot;, more capacity &quot;in the coming months&quot;.</strong></p>",
+          "text": "Amazon Ergo Turbo: limited preview at a claimed 2,200 tokens per second on Trainium3SR; pricing \"to be announced\", more capacity \"in the coming months\". Verified against the Amazon model card · speed is Amazon's claim · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against the <a href=\"https://huggingface.co/Amazon-FMR/Ergo\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon model card</a> · speed is Amazon's claim · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "Hugging Face"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Claude Managed Agents on Amazon Bedrock: beta since 1 December, operated and billed by AWS.</strong>",
+          "html": "<p><strong>Claude Managed Agents on Amazon Bedrock: beta since 1 December, operated and billed by AWS.</strong> No GA date.</p>",
+          "text": "Claude Managed Agents on Amazon Bedrock: beta since 1 December, operated and billed by AWS. No GA date. Verified against the Claude Platform release notes · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against the <a href=\"https://platform.claude.com/docs/en/release-notes/overview\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Platform release notes</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "Anthropic"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Claude Enterprise projects: Analytics API <code>GET /v1/organizations/analytics/projects</code> and Compliance API coverage, both beta since 30 November.</strong>",
+          "html": "<p><strong>Claude Enterprise projects: Analytics API <code>GET /v1/organizations/analytics/projects</code> and Compliance API coverage, both beta since 30 November.</strong> No GA date.</p>",
+          "text": "Claude Enterprise projects: Analytics API GET /v1/organizations/analytics/projects and Compliance API coverage, both beta since 30 November. No GA date. Verified against the Claude Platform release notes · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against the <a href=\"https://platform.claude.com/docs/en/release-notes/overview\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Platform release notes</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "Anthropic"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Claude and OpenAI models on-premises through AWS AI Factories: announced, no price or date.</strong>",
+          "html": "<p><strong>Claude and OpenAI models on-premises through AWS AI Factories: announced, no price or date.</strong> Amazon Bedrock Managed Agents for OpenAI is in public preview, and GPT-6.2 Cyber is &quot;coming soon&quot; to Bedrock.</p>",
+          "text": "Claude and OpenAI models on-premises through AWS AI Factories: announced, no price or date. Amazon Bedrock Managed Agents for OpenAI is in public preview, and GPT-6.2 Cyber is \"coming soon\" to Bedrock. Verified against OpenAI for its part · Claude Reported, TechCrunch · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://openai.com/index/openai-aws-reinvent-2026\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a> for its part · Claude Reported, <a href=\"https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/\" target=\"_blank\" rel=\"noopener noreferrer\">TechCrunch</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "OpenAI",
+            "TechCrunch"
           ],
           "due": null,
           "due_label": null
@@ -6984,8 +7559,8 @@
       "items": [
         {
           "headline": "<strong>Gemini Deep Research agent <code>deep-research-pro-preview-12-2025</code> shuts down 23 October 2026.</strong>",
-          "html": "<p><strong>Gemini Deep Research agent <code>deep-research-pro-preview-12-2025</code> shuts down 23 October 2026.</strong> Migrate to <code>deep-research-preview-04-2026</code> or <code>deep-research-max-preview-04-2026</code>.\nThe shutdown date has passed. As of 29 November the changelog's newest entry is dated 19 November, and it still does not confirm that the shutdown happened. Delete this entry once it does.</p>",
-          "text": "Gemini Deep Research agent deep-research-pro-preview-12-2025 shuts down 23 October 2026. Migrate to deep-research-preview-04-2026 or deep-research-max-preview-04-2026 . The shutdown date has passed. As of 29 November the changelog's newest entry is dated 19 November, and it still does not confirm that the shutdown happened. Delete this entry once it does. Verified that the deprecation was announced, against the Gemini API changelog · shutdown not confirmed · 2026-10-11, rechecked 2026-11-18",
+          "html": "<p><strong>Gemini Deep Research agent <code>deep-research-pro-preview-12-2025</code> shuts down 23 October 2026.</strong> Migrate to <code>deep-research-preview-04-2026</code> or <code>deep-research-max-preview-04-2026</code>.\nThe shutdown date has passed. As of 2 December the changelog's newest entry is dated 1 December, and it still does not confirm that the shutdown happened. Delete this entry once it does.</p>",
+          "text": "Gemini Deep Research agent deep-research-pro-preview-12-2025 shuts down 23 October 2026. Migrate to deep-research-preview-04-2026 or deep-research-max-preview-04-2026 . The shutdown date has passed. As of 2 December the changelog's newest entry is dated 1 December, and it still does not confirm that the shutdown happened. Delete this entry once it does. Verified that the deprecation was announced, against the Gemini API changelog · shutdown not confirmed · 2026-10-11, rechecked 2026-11-18",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> that the deprecation was announced, against the <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">Gemini API changelog</a> · shutdown not confirmed · 2026-10-11, rechecked 2026-11-18</p>",
           "updated": "2026-11-18",
@@ -7022,60 +7597,6 @@
           ],
           "due": "2026-11-30",
           "due_label": "\"by the end of November or perhaps early December 2026\""
-        },
-        {
-          "headline": "<strong>Gemini 4 Argon and Gemini 4 Carbon introductory pricing ends 30 November 2026.</strong>",
-          "html": "<p><strong>Gemini 4 Argon and Gemini 4 Carbon introductory pricing ends 30 November 2026.</strong> Both are $2 per million input tokens and $10 per million output now; $4 and $20 after. Argon's cached input keeps its 95% discount. Carbon became generally available on 10 November.</p>",
-          "text": "Gemini 4 Argon and Gemini 4 Carbon introductory pricing ends 30 November 2026. Both are $2 per million input tokens and $10 per million output now; $4 and $20 after. Argon's cached input keeps its 95% discount. Carbon became generally available on 10 November. Verified against Google for Argon and Carbon , and the Gemini API changelog · 2026-11-12",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against Google for <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/\" target=\"_blank\" rel=\"noopener noreferrer\">Argon</a> and <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/\" target=\"_blank\" rel=\"noopener noreferrer\">Carbon</a>, and the <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">Gemini API changelog</a> · 2026-11-12</p>",
-          "updated": "2026-11-12",
-          "sources": [
-            "Google",
-            "aistudio.google.com"
-          ],
-          "due": "2026-11-30",
-          "due_label": "introductory pricing ends"
-        },
-        {
-          "headline": "<strong>Fast mode for Claude Opus 4.8 is removed on 30 November 2026.</strong>",
-          "html": "<p><strong>Fast mode for Claude Opus 4.8 is removed on 30 November 2026.</strong> After that, <code>speed: &quot;fast&quot;</code> requests on Opus 4.8 return an error rather than falling back; migrate to Opus 5.5.</p>",
-          "text": "Fast mode for Claude Opus 4.8 is removed on 30 November 2026. After that, speed: \"fast\" requests on Opus 4.8 return an error rather than falling back; migrate to Opus 5.5. Verified against the Claude Platform release notes and Claude Code v2.1.316 · 2026-11-06",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against the <a href=\"https://platform.claude.com/docs/en/release-notes/overview\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Platform release notes</a> and <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.316\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Code v2.1.316</a> · 2026-11-06</p>",
-          "updated": "2026-11-06",
-          "sources": [
-            "Anthropic",
-            "GitHub"
-          ],
-          "due": "2026-11-30",
-          "due_label": "removal"
-        },
-        {
-          "headline": "<strong>Claude Sonnet 4.5 (<code>claude-sonnet-4-5-20250929</code>) retires 30 November 2026</strong>",
-          "html": "<p><strong>Claude Sonnet 4.5 (<code>claude-sonnet-4-5-20250929</code>) retires 30 November 2026</strong> on the Claude API; Anthropic recommends Sonnet 5.5.</p>",
-          "text": "Claude Sonnet 4.5 ( claude-sonnet-4-5-20250929 ) retires 30 November 2026 on the Claude API; Anthropic recommends Sonnet 5.5. Verified against the Claude Platform release notes · 2026-10-11, rechecked 2026-10-17",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against the <a href=\"https://platform.claude.com/docs/en/release-notes/overview\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Platform release notes</a> · 2026-10-11, rechecked 2026-10-17</p>",
-          "updated": "2026-10-17",
-          "sources": [
-            "Anthropic"
-          ],
-          "due": "2026-11-30",
-          "due_label": "retirement"
-        },
-        {
-          "headline": "<strong><code>gemini-2.5-pro</code> and <code>gemini-2.5-flash</code> route to <code>gemini-3.8-flash</code> and <code>gemini-3.5-flash-lite</code> from 1 December 2026.</strong>",
-          "html": "<p><strong><code>gemini-2.5-pro</code> and <code>gemini-2.5-flash</code> route to <code>gemini-3.8-flash</code> and <code>gemini-3.5-flash-lite</code> from 1 December 2026.</strong> Both are already unselectable in AI Studio; the changelog lists breaking changes to function calling, <code>thought_signature</code> validation, <code>thinking_level</code> replacing <code>thinking_budget</code>, and removed sampling parameters and prefilled model turns.</p>",
-          "text": "gemini-2.5-pro and gemini-2.5-flash route to gemini-3.8-flash and gemini-3.5-flash-lite from 1 December 2026. Both are already unselectable in AI Studio; the changelog lists breaking changes to function calling, thought_signature validation, thinking_level replacing thinking_budget , and removed sampling parameters and prefilled model turns. Verified against the Gemini API changelog · 2026-11-06",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against the <a href=\"https://aistudio.google.com/docs/changelog\" target=\"_blank\" rel=\"noopener noreferrer\">Gemini API changelog</a> · 2026-11-06</p>",
-          "updated": "2026-11-06",
-          "sources": [
-            "aistudio.google.com"
-          ],
-          "due": "2026-12-01",
-          "due_label": "requests reroute"
         },
         {
           "headline": "<strong><code>gemini-omni-1.1-flash</code> routes to <code>gemini-omni-1.2-flash</code> from 3 December 2026,</strong>",
@@ -7143,6 +7664,32 @@
           "due_label": "registration deadline"
         },
         {
+          "headline": "<strong>ChatGPT Dots for Enterprise: free trial through 13 January 2027, billing from 14 January.</strong>",
+          "html": "<p><strong>ChatGPT Dots for Enterprise: free trial through 13 January 2027, billing from 14 January.</strong> Dots' own email addresses are &quot;soon&quot;, and meeting help is in development, with no dates.</p>",
+          "text": "ChatGPT Dots for Enterprise: free trial through 13 January 2027, billing from 14 January. Dots' own email addresses are \"soon\", and meeting help is in development, with no dates. Verified against OpenAI · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "OpenAI"
+          ],
+          "due": "2027-01-14",
+          "due_label": "Enterprise billing starts"
+        },
+        {
+          "headline": "<strong>Anthropic's reported pacing commitments: next-model pretraining moved from November to January, and a 14-day wait before using a frontier model for capabilities R&amp;D.</strong>",
+          "html": "<p><strong>Anthropic's reported pacing commitments: next-model pretraining moved from November to January, and a 14-day wait before using a frontier model for capabilities R&amp;D.</strong></p>",
+          "text": "Anthropic's reported pacing commitments: next-model pretraining moved from November to January, and a 14-day wait before using a frontier model for capabilities R&D. Reported, AINews · no Anthropic page found · 2026-12-02",
+          "status": "reported",
+          "status_html": "<p>Reported, <a href=\"https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/\" target=\"_blank\" rel=\"noopener noreferrer\">AINews</a> · no Anthropic page found · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "Latent Space"
+          ],
+          "due": "2027-01-31",
+          "due_label": "pretraining in January"
+        },
+        {
           "headline": "<strong>Google Workspace: AI agents must reach Workspace through its MCP servers from 1 February 2027; paid Scaled-tier billing for Gmail, Calendar and Drive starts 1 April 2027.</strong>",
           "html": "<p><strong>Google Workspace: AI agents must reach Workspace through its MCP servers from 1 February 2027; paid Scaled-tier billing for Gmail, Calendar and Drive starts 1 April 2027.</strong> The Gmail server cannot send, reply or forward without &quot;partner access&quot;, and Google has not said who gets it.</p>",
           "text": "Google Workspace: AI agents must reach Workspace through its MCP servers from 1 February 2027; paid Scaled-tier billing for Gmail, Calendar and Drive starts 1 April 2027. The Gmail server cannot send, reply or forward without \"partner access\", and Google has not said who gets it. Reported, TechStackups · Google's addendum not read · 2026-11-29",
@@ -7154,6 +7701,19 @@
           ],
           "due": "2027-02-01",
           "due_label": "agents must use the MCP servers"
+        },
+        {
+          "headline": "<strong>OpenAI's AWS credits for essential-services customers expire 31 March 2027.</strong>",
+          "html": "<p><strong>OpenAI's AWS credits for essential-services customers expire 31 March 2027.</strong> Up to $25 million in total, $50,000 per eligible customer.</p>",
+          "text": "OpenAI's AWS credits for essential-services customers expire 31 March 2027. Up to $25 million in total, $50,000 per eligible customer. Verified against OpenAI · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://openai.com/index/openai-aws-reinvent-2026\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "OpenAI"
+          ],
+          "due": "2027-03-31",
+          "due_label": "credits expire"
         },
         {
           "headline": "<strong>China's draft export controls on 23 AI technologies: no effective date.</strong>",
@@ -7190,6 +7750,19 @@
           "updated": "2026-11-12",
           "sources": [
             "The Decoder"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>Google's opt-out from AI training that keeps Search history on: rolling out globally &quot;over the coming months&quot;.</strong>",
+          "html": "<p><strong>Google's opt-out from AI training that keeps Search history on: rolling out globally &quot;over the coming months&quot;.</strong> It covers future Search, Maps and Shopping activity only.</p>",
+          "text": "Google's opt-out from AI training that keeps Search history on: rolling out globally \"over the coming months\". It covers future Search, Maps and Shopping activity only. Verified against Google · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blog.google/products-and-platforms/products/search/search-services-history-controls/\" target=\"_blank\" rel=\"noopener noreferrer\">Google</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "Google"
           ],
           "due": null,
           "due_label": null

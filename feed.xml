@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/ai-web-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/ai-web-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/ai-web-digest/</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>AI web digest, 2026-12-02</title>
+    <link href="https://awong-pepperoni.github.io/ai-web-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:aiweb/2026-12-02</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;AWS re:Invent dominated the window. Amazon released its first open-weight model, and AWS announced on-premises deployments of both Claude and OpenAI models. Anthropic published AI-discovered, Lean-checked results on lattice cryptography that experts say are asymptotic and do not threaten deployed encryption. Several scheduled changes took effect on 30 November and 1 December: Claude Sonnet 4.5 retired, Gemini 2.5 Pro and Flash now reroute, and Gemini 4's introductory pricing ended.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-web-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>AI web digest, 2026-11-29</title>
     <link href="https://awong-pepperoni.github.io/ai-web-digest/"/>
