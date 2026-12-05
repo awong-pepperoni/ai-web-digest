@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/ai-web-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/ai-web-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/ai-web-digest/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>AI web digest, 2026-12-05</title>
+    <link href="https://awong-pepperoni.github.io/ai-web-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:aiweb/2026-12-05</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;The window was about cryptography and accountability. Nine large tech companies, including OpenAI, Anthropic and Google, backed a US government call to move to post-quantum encryption now. Jensen Huang's congressional testimony and Nvidia's late quarterly filing dominated the press. The model news was mostly open weights: Alibaba's Qwen4-35B-A3B, MiniMax M4 (weights still to come), OpenEuroLLM's Prelude 9B and Ai2's Molmo 3. Google released Gemini 4 Live, and Anthropic published its pretraining loss curve.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/ai-web-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>AI web digest, 2026-12-02</title>
     <link href="https://awong-pepperoni.github.io/ai-web-digest/"/>
